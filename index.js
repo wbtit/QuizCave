@@ -16,4 +16,5 @@ connectDB().then(() => {
     });
 }).catch((error) => {
     console.error("MONGO: Database connection error:", error);
+    process.exitCode = 1;
 })
